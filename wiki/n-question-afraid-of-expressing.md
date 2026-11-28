@@ -14,3 +14,4 @@ label: afraid of expressing
 
 - Counterarguments are produced even faster than opinions.
 - If any great writers were alive at the present time, they might not have the courage to write their great works.
+- In Kierkegaard's *The Present Age*, "the public" is a phantom (虚像) — and we are trapped by this phantom.
