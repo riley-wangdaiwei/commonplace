@@ -60,3 +60,6 @@ category: book
 - [[n-book-freedom-anarchy-and-the-law]] — Freedom, Anarchy, and the Law - An Introduction to Political Philosophy (Richard Taylor)
 - [[n-toread-雨天的书]] — 雨天的书 (周作人)
 - [[n-toread-流言]] — 流言 (张爱玲)
+- [[n-toread-notes-from-underground]] — Notes from Underground (Fyodor Dostoevsky)
+- [[n-toread-the-picture-of-dorian-gray]] — The Picture of Dorian Gray (Oscar Wilde)
+- [[n-toread-waiting-for-god]] — Waiting for God (Simone Weil)
