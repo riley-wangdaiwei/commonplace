@@ -5,14 +5,15 @@ type: question
 category: ""
 date: ""
 status: todo
-label: what determines price
+label: price as a great invention
 ---
 
-# 价格由什么成为大的吗?
+# 价格如何成为伟大的发明?
 
 ## How this question is formed
 
 - 《通往奴役之路》第四章 Notes: 价格去中心化的记录收集起供求条件并传播出去。
+- 相似逻辑的发明有什么?
 
 ## Notes
 
