@@ -96,6 +96,8 @@ function renderBlocks(text) {
       const f = FENCES[+fencem[1]];
       if (f.lang === "mermaid") {
         out.push(`<div class="mermaid">${esc(f.code)}</div>`);
+      } else if (f.lang === "compass") {
+        out.push(compassHtml(f.code));
       } else {
         out.push(`<pre><code>${esc(f.code)}</code></pre>`);
       }
@@ -671,6 +673,159 @@ function viewInbox() {
   renderInbox();
 }
 
+/* ---------- interactive compass (editable quadrant chart) ---------- */
+// A ```compass fenced block lists seed points, one per line:
+//   label | x | y      (x: 0 = no one, 1 = everyone;
+//                       y: 0 = socially acceptable, 1 = socially unacceptable)
+// Click empty space to add a point; hover a point for a small x to
+// delete it. Edits live only in the visitor's own browser
+// (localStorage) -- no backend.
+function parseCompass(code) {
+  const pts = [];
+  for (const ln of String(code).split("\n")) {
+    const parts = ln.split("|").map((s) => s.trim());
+    if (parts.length < 3) continue;
+    const x = parseFloat(parts[1]), y = parseFloat(parts[2]);
+    if (!parts[0] || isNaN(x) || isNaN(y)) continue;
+    pts.push({
+      label: parts[0].slice(0, 24),
+      x: Math.min(0.98, Math.max(0.02, x)),
+      y: Math.min(0.98, Math.max(0.02, y)),
+    });
+  }
+  return pts;
+}
+
+function compassHtml(code) {
+  const seeds = parseCompass(code);
+  return `<div class="compass" data-seeds="${esc(JSON.stringify(seeds))}">
+<div class="compass-chart" style="position:relative;max-width:560px;aspect-ratio:1;border:1px solid #111;margin:8px 0"></div>
+<div class="small">点一下空白处加个点；把鼠标放在点上，点 × 删掉。 <button class="compass-reset" style="border:none;background:none;padding:0;cursor:pointer;text-decoration:underline">[reset]</button></div>
+</div>`;
+}
+
+function initCompass(pageId) {
+  document.querySelectorAll("#view .compass").forEach((el) => {
+    const chart = el.querySelector(".compass-chart");
+    if (!chart || chart.dataset.done) return;
+    chart.dataset.done = "1";
+    let seeds = [];
+    try { seeds = JSON.parse(el.getAttribute("data-seeds") || "[]"); } catch (e) {}
+    const key = "commonplace-compass-v1:" + pageId;
+    let saved = { added: [], removed: [] };
+    try { saved = JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (e) {}
+    if (!Array.isArray(saved.added)) saved.added = [];
+    if (!Array.isArray(saved.removed)) saved.removed = [];
+    const store = () => { try { localStorage.setItem(key, JSON.stringify(saved)); } catch (e) {} };
+    const points = () => seeds.filter((s) => !saved.removed.includes(s.label)).concat(saved.added);
+
+    const NS = "http://www.w3.org/2000/svg";
+    const mk = (tag, attrs) => {
+      const n = document.createElementNS(NS, tag);
+      for (const k in attrs) n.setAttribute(k, attrs[k]);
+      return n;
+    };
+    const MONO = "ui-monospace, Menlo, monospace";
+
+    function render() {
+      const old = chart.querySelector("svg");
+      if (old) old.remove();
+      const svg = mk("svg", { viewBox: "0 0 100 100", width: "100%", height: "100%", style: "display:block;touch-action:manipulation" });
+      svg.appendChild(mk("rect", { x: 0, y: 0, width: 100, height: 100, fill: "#fff" }));
+      svg.appendChild(mk("line", { x1: 50, y1: 0, x2: 50, y2: 100, stroke: "#bbb", "stroke-width": 0.3 }));
+      svg.appendChild(mk("line", { x1: 0, y1: 50, x2: 100, y2: 50, stroke: "#bbb", "stroke-width": 0.3 }));
+      const ax = (x, y, txt, anchor) => {
+        const t = mk("text", { x, y, "font-size": 3.4, fill: "#666", "text-anchor": anchor, "font-family": MONO });
+        t.textContent = txt;
+        svg.appendChild(t);
+      };
+      ax(1.5, 4, "socially unacceptable", "start");
+      ax(1.5, 94, "socially acceptable", "start");
+      ax(1, 98.5, "no one", "start");
+      ax(99, 98.5, "everyone", "end");
+      for (const pt of points()) {
+        const cx = pt.x * 100, cy = (1 - pt.y) * 100;
+        const g = mk("g", { style: "cursor:pointer" });
+        g.appendChild(mk("circle", { cx, cy, r: 1.7, fill: "#111" }));
+        const lab = mk("text", {
+          x: pt.x > 0.72 ? cx - 2.6 : cx + 2.6,
+          y: cy + 1.1, "font-size": 3.2, fill: "#111",
+          "text-anchor": pt.x > 0.72 ? "end" : "start", "font-family": MONO,
+        });
+        lab.textContent = pt.label;
+        g.appendChild(lab);
+        const del = mk("g", { style: "display:none" });
+        del.appendChild(mk("circle", { cx: cx + 2.4, cy: cy - 2.6, r: 3.2, fill: "rgba(0,0,0,0)" }));
+        const x = mk("text", {
+          x: cx + 2.4, y: cy - 1.4, "font-size": 3.8, fill: "#999",
+          "text-anchor": "middle", "font-family": MONO,
+        });
+        x.textContent = "\u00d7";
+        del.appendChild(x);
+        del.addEventListener("click", (ev) => {
+          ev.stopPropagation();
+          const i = saved.added.findIndex((a) => a.label === pt.label && a.x === pt.x && a.y === pt.y);
+          if (i >= 0) saved.added.splice(i, 1);
+          else if (!saved.removed.includes(pt.label)) saved.removed.push(pt.label);
+          store();
+          render();
+        });
+        g.appendChild(del);
+        g.addEventListener("mouseenter", () => { del.style.display = ""; });
+        g.addEventListener("mouseleave", () => { del.style.display = "none"; });
+        svg.appendChild(g);
+      }
+      svg.addEventListener("click", (ev) => {
+        if (ev.target !== svg && ev.target.tagName !== "rect") return;
+        const r = svg.getBoundingClientRect();
+        const x = Math.min(0.98, Math.max(0.02, (ev.clientX - r.left) / r.width));
+        const y = Math.min(0.98, Math.max(0.02, 1 - (ev.clientY - r.top) / r.height));
+        openAdder(x, y, ev.clientX - r.left, ev.clientY - r.top);
+      });
+      chart.appendChild(svg);
+    }
+
+    function openAdder(x, y, px, py) {
+      const old = chart.querySelector(".compass-adder");
+      if (old) old.remove();
+      const input = document.createElement("input");
+      input.className = "compass-adder";
+      input.type = "text";
+      input.maxLength = 24;
+      input.placeholder = "写个名字…";
+      input.setAttribute("style", `position:absolute;left:${px}px;top:${py}px;transform:translate(-50%,-140%);width:150px;font-family:${MONO};font-size:13px;padding:2px 6px;border:1px solid #111;background:#fff;z-index:5`);
+      input.addEventListener("keydown", (ev) => {
+        if (ev.key === "Enter") commit();
+        else if (ev.key === "Escape") input.remove();
+        ev.stopPropagation();
+      });
+      input.addEventListener("blur", () => {
+        if (input.value.trim()) commit();
+        else input.remove();
+      });
+      const commit = () => {
+        const label = input.value.trim();
+        input.remove();
+        if (!label) return;
+        saved.added.push({ label, x, y });
+        store();
+        render();
+      };
+      chart.appendChild(input);
+      input.focus();
+    }
+
+    const resetBtn = el.querySelector(".compass-reset");
+    if (resetBtn) resetBtn.addEventListener("click", () => {
+      saved = { added: [], removed: [] };
+      store();
+      render();
+    });
+
+    render();
+  });
+}
+
 /* ---------- page view ---------- */
 function viewPage(id) {
   const p = BY_ID[id];
@@ -706,6 +861,7 @@ ${bl.length ? bl.map((b) => `<div class="link"><a href="#/${b.id}">${esc(b.title
       if (r && r.catch) r.catch(() => {});
     } catch (e) {}
   }
+  initCompass(p.id);
   if (window.renderMathInElement) {
     try {
       renderMathInElement(v, {

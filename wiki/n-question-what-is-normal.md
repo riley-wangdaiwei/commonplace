@@ -25,17 +25,13 @@ label: what is normal
 
 ### The compass of a natural thing
 
-```mermaid
-quadrantChart
-    title The Compass of a Natural Thing
-    x-axis "no one" --> "everyone"
-    y-axis "socially acceptable" --> "socially unacceptable"
-    "killing ppl": [0.05, 0.95]
-    "喜欢受虐": [0.90, 0.88]
-    "有怪癖": [0.88, 0.72]
-    "fully altruistic": [0.08, 0.18]
-    "完全不喜欢 sadness": [0.15, 0.32]
-    "greeting ppl": [0.90, 0.12]
+```compass
+killing ppl | 0.05 | 0.95
+喜欢受虐 | 0.90 | 0.88
+有怪癖 | 0.88 | 0.72
+fully altruistic | 0.08 | 0.18
+完全不喜欢 sadness | 0.15 | 0.32
+greeting ppl | 0.90 | 0.12
 ```
 
 ### Archaeological realism / background realism
