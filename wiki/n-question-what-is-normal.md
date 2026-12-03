@@ -23,20 +23,35 @@ label: what is normal
 
 ## Notes
 
-### The compass of a natural thing
+### The compass of a natural thing ④
 
-- Axes: socially unacceptable ↔ socially acceptable; no one ↔ everyone. Anchor points: killing people (unacceptable); liking being abused （喜欢受虐）; having quirks （有怪癖）; greeting people (acceptable — everyone does it); altruistic; sadness.
+```mermaid
+quadrantChart
+    title The Compass of a Natural Thing
+    x-axis "no one" --> "everyone"
+    y-axis "socially acceptable" --> "socially unacceptable"
+    "killing ppl": [0.05, 0.95]
+    "喜欢受虐": [0.50, 0.85]
+    "有怪癖": [0.55, 0.70]
+    "fully altruistic": [0.05, 0.60]
+    "完全不喜欢 sadness": [0.25, 0.55]
+    "greeting ppl": [0.85, 0.45]
+```
 
 ### Archaeological realism / background realism
 
 - "Normality" in art is time-bound. The present feels weird when named too precisely: a "telephone" in an old song is good, while an "iPhone" draws attention to Now — it's hyper specific rather than universal.
+- Margin note: "iPhone in a … of a song is just 'abnormal' & 'unreal' to me."
 - Moral normality is noticed more when it fades: a man littering in a 1980s film draws my attention; it dawned on me that it's a sign of an era. It brings strangeness, unlike "telephone" in a song.
-- (In real life, seeing) Norm has a … feeling. (@Nicole) [one word unclear, p.33]
+- (In real life, seeing) Norm has a … feeling. (@Nicole) ③
 
-### The study of normality, in five aspects
+### The study of normality, in five aspects ②
 
-- 1) Behavior and phenomena… 2) how "normality" is shaped by the crowd… 3) how it plays out in reality… 4) its dynamics, which get more interesting when… 5) why "normality" goes undiscussed — "the largest consensus, what most people in reality agree on most" — and the dynamics of its definition and our feeling about it.
-- [Details of aspects 1–4, pp.31–32 — handwriting unclear.]
+1. 行为与现象拥有其本身之"正常性"
+2. "正常性"受人群的影响……（每个体系……的定义）
+3. "正常性"在现实中……，与……的差别（文学、电影）
+4. "正常性"有时……，更有趣的 dynamics……
+5. "正常性"不被讨论——"最大共识，即在现实中最被大多数人认同"——以及……的 dynamics（对于其定义与对其的感受）
 
 ### Methods | Theories (p.32)
 
@@ -56,6 +71,13 @@ Theories:
 - Norm & Privacy? — To show who I am → Norms are challenged. See [[n-question-Privacy & Social Distances]].
 - FinTech? 我的价值?
 
-### Human nature
+### Human nature ①
 
-- "An abnormal country" — the biggest … in China is still the lack of common sense; a country that cannot … a social value system. Thomas Paine. "人性" … political science … economics … "人性"吗? [p.33, handwriting unclear.]
+- "An abnormal country" — the biggest … in China is still the lack of common sense; a country that cannot … a social value system. Thomas Paine. "人性" … political science … economics … "人性"吗?
+
+## 还没看清
+
+- ① p.33：人性那段——common sense、Thomas Paine、"人性"与政治学/经济学，字迹看不清（只看清"一个'不正常国家'"和"common sense"）。
+- ② p.31–32：五个方面第 2、3、4 条的后半部分，字迹看不清。
+- ③ p.33：archaeological realism 最后一句，"Norm 有……感"，感前面那个词看不清。
+- ④ p.27：指南针上几个点的位置是按本子草图大概放的，你看一眼位置对不对。

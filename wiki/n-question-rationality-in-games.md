@@ -43,7 +43,7 @@ label: rationality in games
 - The Stag-Hunt Game & the norm of behavior. (Related reading: [Big Push, Murphy–Shleifer–Vishny](https://scholar.harvard.edu/files/shleifer/files/indust_big_push.pdf))
 - Pride of lions.
 - The Rule of Law > The Rule of Man ("The good king").
-- [Dao De Jing notes (ch. 4, ch. 5), p.28 — handwriting unclear.]
+- Dao De Jing notes (ch. 4, ch. 5) ①
 
 ### Strategic Voting
 
@@ -64,6 +64,12 @@ label: rationality in games
 - "…by Agreement. If the agents can communicate (without excessive cost) they can ensure a common understanding of their problem by discussing it. They can choose a coordination equilibrium…" (p.33)
 - Thomas Schelling (p.36): in a novel coordination problem, sophisticated participants can pick out the salience equilibrium. In a familiar coordination problem without communication, the source of mutual expectations is precedent: acquaintance with past solved instances of their present coordination problem. → Convention.
 - "The only advantage of following the precise mix suggested by equilibrium is that it motivates the other player to do the same." (p.31, *Algorithmic Game Theory*, CMU)
-- Camus: a kind of "reasoning process" whose method is a kind of "balance" — [rest of the note, p.34, handwriting unclear].
+- Camus: a kind of "reasoning process" whose method is a kind of "balance" ②
 - DRP mindmap (11-14-25): Rationality → Best Response → The Norm of Behavior. Rationality & common knowledge. Cooperation game / "convention". Modeling conventions? Updating beliefs.
-- [Notebook p.34, two more "Is rationality…" sub-questions — handwriting unclear.]
+- Two more "Is rationality…" sub-questions (p.34) ③
+
+## 还没看清
+
+- ① p.28：道德经 ch.4 (a、b) 和 ch.5 (d、e) 四条笔记，字迹看不清。
+- ② p.34：Camus 那段后半句看不清，只看清"一种'推理过程'，方式是'……的平衡'"。
+- ③ p.34：另外两个 "Rationality 是……的吗？" 小问题，字迹看不清。
