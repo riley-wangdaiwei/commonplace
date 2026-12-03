@@ -25,8 +25,7 @@ label: what is normal
 
 ### The compass of a natural thing
 
-- Axes: socially unacceptable ↔ socially acceptable; no one ↔ everyone. Anchor points: killing people (unacceptable); greeting people (acceptable — everyone does it); altruistic; sadness.
-- [Other labels on the compass, p.27 — handwriting unclear.]
+- Axes: socially unacceptable ↔ socially acceptable; no one ↔ everyone. Anchor points: killing people (unacceptable); liking being abused （喜欢受虐）; having quirks （有怪癖）; greeting people (acceptable — everyone does it); altruistic; sadness.
 
 ### Archaeological realism / background realism
 

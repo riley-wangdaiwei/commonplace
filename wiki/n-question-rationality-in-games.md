@@ -13,6 +13,7 @@ label: rationality in games
 ## How this question is formed
 
 - In real life, when we have to anticipate the other side （当虑敌情）, how do we model the assumption that others are rational? In games, who do we call "the stupid person" — and how *rational*?
+- 在我心脏难受时，因为害怕卡被盗刷，没有咨询网络医生，我自己觉得奇怪，因为我很怕死。
 - Strategies in games are solved by eliminating actions that players will **NEVER** play (strict dominance, IESDS).
 - Formalizing the process of deciding what is rational / irrational.
 - Is rationality a common knowledge in games?
@@ -26,14 +27,15 @@ label: rationality in games
 
 ### The Battle of Sociopaths
 
-> [为什么社会期待这种东西!?]
-> [行为为什么会这样想, 行为有病吧]
-> [是你有病吧]
-> [是我有病吗]
-> [不是我, 可能是我有病。]
-> [人是, 行为都有病。]
-> [如果我们都有病, 那你才是 Sociopath。]
-> [是我, 是哦。]
+> "为什么你会相信这种东西?" — 你说
+> "你为什么会这样想, 你才有病吧。" — 我说
+> "是你有病吧。" — 过了很久, 他说
+> "是哦, 可能是我有病。" — 我突然缓过来
+> "不是, 你们都有病。" — 他说
+> "如果我们都有病, 那你才是 sociopath。" — 我说
+> "哦是哦。" — 他回答
+>
+> 所有人都不知道对方在想, 甚至不知道大部分人在想什么。然后大家笑了。
 
 ### Game Theory (Ch5)
 
@@ -60,8 +62,8 @@ label: rationality in games
 - David Lewis, *Convention* (2002, Wiley-Blackwell). Coordination games.
 - "Now that replication is not an interaction process in which one person works out the consequences of his beliefs about the world — include other people who are working out the consequences of their beliefs in (including) their belief in other people who…" (p.32)
 - "…by Agreement. If the agents can communicate (without excessive cost) they can ensure a common understanding of their problem by discussing it. They can choose a coordination equilibrium…" (p.33)
-- Schelling (p.36): in a novel coordination problem, sophisticated participants can pick out the salience equilibrium. In a familiar coordination problem without communication, the source of mutual expectations is precedent: acquaintance with past solved instances of their present coordination problem. → Convention.
+- Thomas Schelling (p.36): in a novel coordination problem, sophisticated participants can pick out the salience equilibrium. In a familiar coordination problem without communication, the source of mutual expectations is precedent: acquaintance with past solved instances of their present coordination problem. → Convention.
 - "The only advantage of following the precise mix suggested by equilibrium is that it motivates the other player to do the same." (p.31, *Algorithmic Game Theory*, CMU)
 - Camus: a kind of "reasoning process" whose method is a kind of "balance" — [rest of the note, p.34, handwriting unclear].
 - DRP mindmap (11-14-25): Rationality → Best Response → The Norm of Behavior. Rationality & common knowledge. Cooperation game / "convention". Modeling conventions? Updating beliefs.
-- [Notebook p.25, second bullet, and p.34, two more "Is rationality…" sub-questions — handwriting unclear.]
+- [Notebook p.34, two more "Is rationality…" sub-questions — handwriting unclear.]
