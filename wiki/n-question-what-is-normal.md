@@ -23,7 +23,7 @@ label: what is normal
 
 ## Notes
 
-### The compass of a natural thing ④
+### The compass of a natural thing
 
 ```mermaid
 quadrantChart
@@ -31,11 +31,11 @@ quadrantChart
     x-axis "no one" --> "everyone"
     y-axis "socially acceptable" --> "socially unacceptable"
     "killing ppl": [0.05, 0.95]
-    "喜欢受虐": [0.50, 0.85]
-    "有怪癖": [0.55, 0.70]
-    "fully altruistic": [0.05, 0.60]
-    "完全不喜欢 sadness": [0.25, 0.55]
-    "greeting ppl": [0.85, 0.45]
+    "喜欢受虐": [0.90, 0.88]
+    "有怪癖": [0.88, 0.72]
+    "fully altruistic": [0.08, 0.18]
+    "完全不喜欢 sadness": [0.15, 0.32]
+    "greeting ppl": [0.90, 0.12]
 ```
 
 ### Archaeological realism / background realism
@@ -80,4 +80,3 @@ Theories:
 - ① p.33：人性那段——common sense、Thomas Paine、"人性"与政治学/经济学，字迹看不清（只看清"一个'不正常国家'"和"common sense"）。
 - ② p.31–32：五个方面第 2、3、4 条的后半部分，字迹看不清。
 - ③ p.33：archaeological realism 最后一句，"Norm 有……感"，感前面那个词看不清。
-- ④ p.27：指南针上几个点的位置是按本子草图大概放的，你看一眼位置对不对。
