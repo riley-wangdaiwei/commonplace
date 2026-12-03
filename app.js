@@ -746,6 +746,7 @@ function initCompass(pageId) {
       for (const pt of points()) {
         const cx = pt.x * 100, cy = (1 - pt.y) * 100;
         const g = mk("g", { style: "cursor:pointer" });
+        g.appendChild(mk("circle", { cx, cy, r: 5, fill: "rgba(0,0,0,0)" }));
         g.appendChild(mk("circle", { cx, cy, r: 1.7, fill: "#111" }));
         const lab = mk("text", {
           x: pt.x > 0.72 ? cx - 2.6 : cx + 2.6,
@@ -775,13 +776,6 @@ function initCompass(pageId) {
         g.addEventListener("mouseleave", () => { del.style.display = "none"; });
         svg.appendChild(g);
       }
-      svg.addEventListener("click", (ev) => {
-        if (ev.target !== svg && ev.target.tagName !== "rect") return;
-        const r = svg.getBoundingClientRect();
-        const x = Math.min(0.98, Math.max(0.02, (ev.clientX - r.left) / r.width));
-        const y = Math.min(0.98, Math.max(0.02, 1 - (ev.clientY - r.top) / r.height));
-        openAdder(x, y, ev.clientX - r.left, ev.clientY - r.top);
-      });
       chart.appendChild(svg);
     }
 
@@ -814,6 +808,17 @@ function initCompass(pageId) {
       chart.appendChild(input);
       input.focus();
     }
+
+    chart.addEventListener("click", (ev) => {
+      if (ev.target.closest("g") || ev.target.closest("input")) return;
+      const svgEl = chart.querySelector("svg");
+      if (!svgEl) return;
+      const r = svgEl.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      const x = Math.min(0.98, Math.max(0.02, (ev.clientX - r.left) / r.width));
+      const y = Math.min(0.98, Math.max(0.02, 1 - (ev.clientY - r.top) / r.height));
+      openAdder(x, y, ev.clientX - r.left, ev.clientY - r.top);
+    });
 
     const resetBtn = el.querySelector(".compass-reset");
     if (resetBtn) resetBtn.addEventListener("click", () => {
