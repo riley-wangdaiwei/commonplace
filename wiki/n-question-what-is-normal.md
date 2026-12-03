@@ -84,3 +84,16 @@ Norm & Privacy → [[n-question-Privacy & Social Distances]]
 - 爸爸常說：中國最大的問題是沒有 common sense——一個"不正常國家"，脫離主流社會價值體系的國家。
 - Thomas Paine.
 - 柴靜採訪他的時候，他說他幫共黨地下黨員遺體送回大陸，靠的是人性，沒有什麼政治考量。政治學、經濟學應該更多地考慮人性嗎？人性是什麼？
+
+### Q12 (Cont.)
+
+- Normality in individual experience: p.39 + the peripheral individual experience; describability (shareability).
+- The irrationality of Normality: 如被大众情绪左右的东西，通常会赚到钱?
+- Contextual Norms affect the legitimacy thus the rules: Privacy & the Data Market; Privacy 在 Anglo-Saxon 的政治学说明 (property as a right); 有关吗?，人并不 care about privacy? (they close the cookie consent interface when they can) — The Privacy Paradox （因果关系? Correlation?). See also [[n-question-Privacy & Social Distances]].
+- The Probability of the birth of a norm: The abnormality of 'a country without monarchy?'; I read later Daniel Ham…
+
+### Q2 — 喜欢研究 (Cont.)
+
+- 在社会学里，中间的那个人在模型中特别重要，是决定性的作用。
+- The Median Voter
+- The marginal consumer in Monopolists choosing quality
