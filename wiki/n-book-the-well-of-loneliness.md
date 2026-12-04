@@ -5,7 +5,7 @@ type: book
 category: book
 author: Radclyffe Hall
 date: 
-status: 
+status: done
 kind: book
 url: ""
 ---
