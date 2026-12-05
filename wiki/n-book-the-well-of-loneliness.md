@@ -49,3 +49,11 @@ Outrageous, Puddle would feel it to be, that wilfully selfish tyranny of silence
 ... Have courage; do the best you can with your burden. But above all be honourable. Cling to your honour for the sake of those others who share the same burden. For their sakes show the world that people like you and they can be quite as selfless and fine as the rest of mankind. Let your life go to prove this — it would be a really great life-work, Stephen.
 
 ... Someday the world will recognize this, but meanwhile there's plenty of work that's waiting. For the sake of all the others who are like you, but less strong and less gifted perhaps, many of them, it's up to you to have the courage to make good, and I'm here to help you do it, Stephen.
+
+But beyond the bounds of this turbulent river would lie gentle and most placid harbours of refuge; harbours in which the body could repose with contentment, while the lips spoke slow, indolent words; and the eyes beheld a dim, golden haze that blinded the while it revealed all beauty.
+
+And through giving she would be left defenceless, ... No, Mary must not give until she had counted the cost of that gift, until she was restored in body and mind, and was able to form a considered judgement.
+
+... 'You're not working, and yet work's your only weapon.'
+
+... Yet outside there are are happy people who sleep the sleep of the so-called righteous. When they wake it will be to persecute those who, through no known fault of their own, have been set apart from the day of their birth, deprived of all sympathy, all understanding.
