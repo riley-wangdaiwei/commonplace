@@ -162,3 +162,4 @@ category: film
 - [[n-film-28-days-later]] — 28 Days Later (Danny Boyle)
 - [[n-film-you-can-see-everything]] — You Can See Everything (Nathan Fielder, Lance Oppenheim)
 - [[n-film-the-count-of-monte-cristo]] — The Count of Monte Cristo (Kevin Reynolds)
+- [[n-film-l-a-confidential]] — L.A. Confidential (Curtis Hanson)
