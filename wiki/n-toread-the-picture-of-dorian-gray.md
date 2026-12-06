@@ -5,7 +5,7 @@ type: book
 category: book
 author: Oscar Wilde
 date: 
-status: todo
+status: done
 kind: book
 url: ""
 ---
@@ -13,3 +13,4 @@ url: ""
 # The Picture of Dorian Gray
 
 - Author: Oscar Wilde
+- Publisher: 上海译文出版社
