@@ -63,3 +63,4 @@ category: book
 - [[n-toread-notes-from-underground]] — Notes from Underground (Fyodor Dostoevsky)
 - [[n-toread-the-picture-of-dorian-gray]] — The Picture of Dorian Gray (Oscar Wilde)
 - [[n-toread-waiting-for-god]] — Waiting for God (Simone Weil)
+- [[n-toread-critique-of-cynical-reason]] — Critique of Cynical Reason (Peter Sloterdijk)
