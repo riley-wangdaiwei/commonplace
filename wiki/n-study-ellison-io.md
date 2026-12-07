@@ -21,6 +21,7 @@ label: ""
 - [Monopoly and Product Quality](#monopoly-and-product-quality)
 - [Multiple Product Monopoly Pricing](#multiple-product-monopoly-pricing)
 - [Durable Goods Monopoly](#durable-goods-monopoly)
+- [Information Design](#information-design)
 
 Self-study notes. L01: Monopoly Pricing & Durable Goods, I — Glenn Ellison.
 
@@ -119,3 +120,41 @@ Since $c_1 (= 0) < c_2 (> 0) \Rightarrow MC_1 < MC_2$. With the price lower, the
 - The Rental Model
 - Commitment Problem
 - Coase Conjecture
+
+## Information Design
+
+L2 cont. Roesler & Szentes (2017).
+
+Denote:
+
+- $v \in [0, 18]$ be buyer's valuation w/ prior $F$
+- $p \geq 0$ be price
+- $\sigma$ be signal, $s \sim \sigma(\cdot|v)$
+- $\pi(p, G)$ be seller profit
+- $CS(p, G)$ be consumer surplus
+
+**Claim:** Partial info can raise both buyer surplus and seller profit compared to full disclosure.
+
+**Example:** $v \sim U[0, 18]$, $c = 6$. Signal:
+
+$$s = \begin{cases} L & \text{if } v \in [0, 6] \\ M & \text{if } v \in [6, 14] \\ H & \text{if } v \in [14, 18] \end{cases}$$
+
+Bayesian updating: $E(v|L) = 3$, $E(v|M) = 10$, $E(v|H) = 16$.
+
+$p^m = 10$, $q^m = \frac{2}{3}$.
+
+$$\pi = \frac{2}{3} \cdot (10-6) = \frac{8}{3}, \quad CS = \frac{2}{9} \cdot (16-10) = \frac{4}{3}$$
+
+$(CS, \pi)$: no info $(0, 3)$, partial info $(\frac{4}{3}, \frac{8}{3})$, full info $(1, 2)$.
+
+**Roesler & Szentes (2017):** let buyers decide — which signal distribution $G(s)$ max $CS$?
+
+Step 1: let $g(s)$ be the PDF: $g(s) = \frac{\underline{s}}{s^2}$ on $[\underline{s}, \bar{s}]$, with an atom at $\underline{s}$.
+
+$$\forall p \in [\underline{s}, \bar{s}], \quad \text{demand} = 1 - G(p) = \frac{\underline{s}}{p}, \quad \text{so } \pi(p) = p \cdot \frac{\underline{s}}{p} = \underline{s}$$
+
+Profit is flat in $p$.
+
+Step 2: no arbitrary $G \in G_{\underline{s}, \bar{s}}$ beats it — mean-preserving spread (CDF diagram; ticks $\bar{\pi}$ (= $\underline{s}$) and $\underline{s}_{max}$).
+
+Zero DWL frontier: the line from $(\pi = \mu, CS = 0)$ down to $(\mu - \underline{s}, \underline{s})$ — the buyer-optimal point.
