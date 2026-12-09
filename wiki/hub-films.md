@@ -163,3 +163,4 @@ category: film
 - [[n-film-you-can-see-everything]] — You Can See Everything (Nathan Fielder, Lance Oppenheim)
 - [[n-film-the-count-of-monte-cristo]] — The Count of Monte Cristo (Kevin Reynolds)
 - [[n-film-l-a-confidential]] — L.A. Confidential (Curtis Hanson)
+- [[n-film-water-lilies]] — Water Lilies (Céline Sciamma)
