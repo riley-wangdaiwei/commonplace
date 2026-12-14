@@ -65,7 +65,7 @@
    "year": "",
    "venue": "",
    "url": "",
-   "body": "# game-theory\n\n- [[n-reading-strategic-voting]] — Strategic Voting\n- [[n-reading-minority-game]] — The minority game\n- [[n-toread-the-stag-hunt-game-the-norm-of-behavior]] — The stag hunt game & the norm of behavior\n- [[n-question-rationality-in-games]] — rationality in games\n",
+   "body": "# game-theory\n\n- [[n-notion-strategic-voting]] — Strategic Voting\n- [[n-notion-minority-game]] — The minority game\n- [[n-toread-the-stag-hunt-game-the-norm-of-behavior]] — The stag hunt game & the norm of behavior\n- [[n-question-rationality-in-games]] — rationality in games\n",
    "links": []
   },
   {
@@ -81,7 +81,7 @@
    "year": "",
    "venue": "",
    "url": "",
-   "body": "# privacy\n\n- [[n-mcp-48h-20261004]] — MCP servers had a rough 48 hours: 4 unauthenticated CVEs\n- [[n-reading-shame-pride]] — Shame and Pride\n- [[n-reading-future-imperfect-5]] — Future Imperfect Chpt 5\n- [[n-reading-antitrust-fb]] — Antitrust Economics at a time of upheaval: Chp14 The German Facebook Case\n- [[n-reading-firm-boundaries]] — Firm boundaries revisited (Masten, Lafontaine & Slade, JEL 2007)\n- [[n-toread-privacy-as-contextual-integrity-nissenba]] — Privacy as Contextual Integrity (Nissenbaum)\n- [[n-question-who-reviews-the-default]] — Who reviews the default\n",
+   "body": "# privacy\n\n- [[n-mcp-48h-20261004]] — MCP servers had a rough 48 hours: 4 unauthenticated CVEs\n- [[n-notion-shame-pride]] — Shame and Pride\n- [[n-notion-future-imperfect-5]] — Future Imperfect Chpt 5\n- [[n-notion-antitrust-fb]] — Antitrust Economics at a time of upheaval: Chp14 The German Facebook Case\n- [[n-notion-firm-boundaries]] — Firm boundaries revisited (Masten, Lafontaine & Slade, JEL 2007)\n- [[n-toread-privacy-as-contextual-integrity-nissenba]] — Privacy as Contextual Integrity (Nissenbaum)\n- [[n-question-who-reviews-the-default]] — Who reviews the default\n",
    "links": []
   },
   {
@@ -97,7 +97,7 @@
    "year": "",
    "venue": "",
    "url": "",
-   "body": "# web3\n\n- [[n-reading-vitalik-privacy]] — Why I support Privacy\n- [[n-reading-trust-at-scale]] — Trust at Scale: The Economic Limits of Cryptocurrencies and Blockchains\n",
+   "body": "# web3\n\n- [[n-notion-vitalik-privacy]] — Why I support Privacy\n- [[n-notion-trust-at-scale]] — Trust at Scale: The Economic Limits of Cryptocurrencies and Blockchains\n",
    "links": []
   },
   {
