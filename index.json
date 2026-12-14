@@ -1,7 +1,7 @@
 {
  "meta": {
   "generator": "build.py",
-  "pages": 261
+  "pages": 262
  },
  "pages": [
   {
@@ -81,7 +81,7 @@
    "year": "",
    "venue": "",
    "url": "",
-   "body": "# privacy\n\n- [[n-mcp-48h-20261004]] — MCP servers had a rough 48 hours: 4 unauthenticated CVEs\n- [[n-notion-shame-pride]] — Shame and Pride\n- [[n-notion-future-imperfect-5]] — Future Imperfect Chpt 5\n- [[n-notion-antitrust-fb]] — Antitrust Economics at a time of upheaval: Chp14 The German Facebook Case\n- [[n-notion-firm-boundaries]] — Firm boundaries revisited (Masten, Lafontaine & Slade, JEL 2007)\n- [[n-toread-privacy-as-contextual-integrity-nissenba]] — Privacy as Contextual Integrity (Nissenbaum)\n- [[n-question-who-reviews-the-default]] — Who reviews the default\n",
+   "body": "# privacy\n\n- [[n-mcp-48h-20261004]] — MCP servers had a rough 48 hours: 4 unauthenticated CVEs\n- [[n-notion-shame-pride]] — Shame and Pride\n- [[n-notion-future-imperfect-5]] — Future Imperfect Chpt 5\n- [[n-notion-antitrust-fb]] — Antitrust Economics at a time of upheaval: Chp14 The German Facebook Case\n- [[n-notion-firm-boundaries]] — Firm boundaries revisited (Masten, Lafontaine & Slade, JEL 2007)\n- [[n-toread-privacy-as-contextual-integrity-nissenba]] — Privacy as Contextual Integrity (Nissenbaum)\n- [[n-question-who-reviews-the-default]] — Who reviews the default\n- [[n-note-drittwirkung]] — Horizontal Application of Fundamental Rights (Drittwirkung)\n",
    "links": []
   },
   {
@@ -3188,6 +3188,22 @@
    "venue": "dev.to",
    "url": "https://dev.to/kielltampubolon/mcp-servers-had-a-rough-48-hours-4-unauthenticated-cves-4oco",
    "body": "# MCP servers had a rough 48 hours: 4 unauthenticated CVEs\n\n## Thesis\n\n多个 MCP 服务器把工具接口裸奔上网, 认证缺失是系统性问题\n\n## Notes\n\n- 4 个 MCP 服务器的 HTTP/SSE 工具接口没设认证, 谁都能连 (CVSS 9.8/10.0)\n- GitLab Workhorse 那个最狠: 工具调用能把服务器环境变量读出来 -- 字符串越过信任边界\n- LiteLLM: 有认证检查, 但任意 Bearer token 都被当成合法 (假锁), 已确认被利用, 进了 CISA KEV\n- CVE = 漏洞身份证号; CVSS = 严重程度打分; KEV = 正在被利用名单\n- 研究连接: 没认证 = 系统不知道用户是谁 = 同意(consent)无处可挂, 同意机制直接失效\n",
+   "links": []
+  },
+  {
+   "id": "n-note-drittwirkung",
+   "title": "drittwirkung",
+   "label": "drittwirkung",
+   "type": "note",
+   "category": "privacy",
+   "kind": "",
+   "date": "",
+   "status": "",
+   "authors": "",
+   "year": "",
+   "venue": "",
+   "url": "",
+   "body": "# Horizontal Application of Fundamental Rights (Drittwirkung)\n\n## 1. Horizontal Application of Fundamental Rights (Drittwirkung)\n\n**Breaks the state-only boundary:** Unlike traditional Negative Vertical Protection (NVP)—which only restrains government power—horizontal application extends constitutional rights into private-to-private relationships (e.g., employer vs. employee, private university vs. student, platform vs. user).\n\n**Dual rights-holders:** In a horizontal dispute, both sides are private actors who hold constitutional rights, rather than a rights-bearing citizen facing a non-rights-bearing state.\n\n**Initial goal (Strengthening CE):** It prevents powerful private actors—especially digital platforms acting as \"new governors\"—from using private law or technical control to silence or discriminate against individuals, ensuring constitutional guarantees work in real life.\n\n**Built-in tension:** Protecting one private party's fundamental right almost always restricts another private party's autonomy or competing constitutional freedom.\n\n## 2. \"Limiting Speech by Speech\"\n\n**Core definition:** Social media platforms invoke their own constitutional right to freedom of expression (specifically, editorial discretion and content curation) to restrict, downrank, or remove users' speech via Terms of Service and content moderation.\n\n**Why it is the quintessential horizontal dilemma:** It illustrates the same fundamental right (free speech) colliding head-on between two private actors in the digital sphere—the platform as an editor/speaker versus the user as an individual speaker.\n\n**The two-way constitutional trap (Balkin's Free Speech Triangle):**\n\n- If the state stays out (protecting platform autonomy): Platforms use their protected editorial speech rights to exclude or suppress user speech (hurting users' expression).\n- If the state forces carriage (e.g., Moody v. NetChoice): Requiring platforms to host all user speech violates the platforms' own First Amendment editorial expression (hurting platforms' expression).\n\n## 3. How They Connect to the Main Thesis (Protecting CE)\n\n**Cause and effect:** Extending free speech principles into private digital spaces (horizontal application) puts both platforms and users inside the constitutional speech framework, directly producing the conflict of \"limiting speech by speech.\"\n\n**Key takeaway for Constitutional Efficiency (CE):** Simply extending rights horizontally is not enough to secure CE. When private rights collide in this zero-sum way, the legal system must rely on proportionate regulation, narrow standards (like France's Decision n° 2018-773 DC), and procedural safeguards—transparency, reasoned explanation, and independent review (Pollicino)—to reconcile competing freedoms without crushing either side.\n",
    "links": []
   },
   {
