@@ -13,3 +13,4 @@ category: privacy
 - [[n-notion-firm-boundaries]] — Firm boundaries revisited (Masten, Lafontaine & Slade, JEL 2007)
 - [[n-toread-privacy-as-contextual-integrity-nissenba]] — Privacy as Contextual Integrity (Nissenbaum)
 - [[n-question-who-reviews-the-default]] — Who reviews the default
+- [[n-note-drittwirkung]] — Horizontal Application of Fundamental Rights (Drittwirkung)
