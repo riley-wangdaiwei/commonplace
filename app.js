@@ -682,23 +682,32 @@ function viewInbox() {
 // (localStorage) -- no backend.
 function parseCompass(code) {
   const pts = [];
+  const axes = { left: "no one", right: "everyone", bottom: "socially acceptable", top: "socially unacceptable" };
   for (const ln of String(code).split("\n")) {
-    const parts = ln.split("|").map((s) => s.trim());
+    const line = ln.trim();
+    if (line.toLowerCase().startsWith("axes:")) {
+      const a = line.slice(5).split("|").map((s) => s.trim());
+      if (a.length >= 4 && a.every(Boolean)) {
+        axes.left = a[0]; axes.right = a[1]; axes.bottom = a[2]; axes.top = a[3];
+      }
+      continue;
+    }
+    const parts = line.split("|").map((s) => s.trim());
     if (parts.length < 3) continue;
     const x = parseFloat(parts[1]), y = parseFloat(parts[2]);
     if (!parts[0] || isNaN(x) || isNaN(y)) continue;
     pts.push({
-      label: parts[0].slice(0, 24),
+      label: parts[0].slice(0, 40),
       x: Math.min(0.98, Math.max(0.02, x)),
       y: Math.min(0.98, Math.max(0.02, y)),
     });
   }
-  return pts;
+  return { pts, axes };
 }
 
 function compassHtml(code) {
-  const seeds = parseCompass(code);
-  return `<div class="compass" data-seeds="${esc(JSON.stringify(seeds))}">
+  const { pts: seeds, axes } = parseCompass(code);
+  return `<div class="compass" data-seeds="${esc(JSON.stringify(seeds))}" data-axes="${esc(JSON.stringify(axes))}">
 <div class="compass-chart" style="position:relative;max-width:560px;aspect-ratio:1;border:1px solid #111;margin:8px 0"></div>
 <div class="small">点一下空白处加个点；把鼠标放在点上，点 × 删掉。 <button class="compass-reset" style="border:none;background:none;padding:0;cursor:pointer;text-decoration:underline">[reset]</button></div>
 </div>`;
@@ -711,6 +720,8 @@ function initCompass(pageId) {
     chart.dataset.done = "1";
     let seeds = [];
     try { seeds = JSON.parse(el.getAttribute("data-seeds") || "[]"); } catch (e) {}
+    let axes = { left: "no one", right: "everyone", bottom: "socially acceptable", top: "socially unacceptable" };
+    try { axes = Object.assign(axes, JSON.parse(el.getAttribute("data-axes") || "{}")); } catch (e) {}
     const key = "commonplace-compass-v1:" + pageId;
     let saved = { added: [], removed: [] };
     try { saved = JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (e) {}
@@ -739,10 +750,10 @@ function initCompass(pageId) {
         t.textContent = txt;
         svg.appendChild(t);
       };
-      ax(1.5, 4, "socially unacceptable", "start");
-      ax(1.5, 94, "socially acceptable", "start");
-      ax(1, 98.5, "no one", "start");
-      ax(99, 98.5, "everyone", "end");
+      ax(1.5, 4, axes.top, "start");
+      ax(1.5, 94, axes.bottom, "start");
+      ax(1, 98.5, axes.left, "start");
+      ax(99, 98.5, axes.right, "end");
       for (const pt of points()) {
         const cx = pt.x * 100, cy = (1 - pt.y) * 100;
         const g = mk("g", { style: "cursor:pointer" });
