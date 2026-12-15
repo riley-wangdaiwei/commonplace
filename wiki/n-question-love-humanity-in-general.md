@@ -19,7 +19,7 @@ label: love humanity in general
 ## The compass
 
 ```compass
-axes: not specific | specific | not all | all
+axes: hate specific | love specific | hate all | love all
 Agape | 0.80 | 0.80
 cynics / Pragmatists / Tinkerers | 0.80 | 0.20
 ```
