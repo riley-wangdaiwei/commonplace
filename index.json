@@ -1,7 +1,7 @@
 {
  "meta": {
   "generator": "build.py",
-  "pages": 262
+  "pages": 263
  },
  "pages": [
   {
@@ -3434,6 +3434,24 @@
    "url": "",
    "body": "# Is earning money actually the value you generate, or is it just the result of a game you participate in?\n\n## How this question is formed\n\n- Being a buyer and a seller feels like a performance, not something natural.\n- Money feels like a prop (道具) in a game called economics.\n- People spend money because they have money; if they didn't, they'd only buy necessary goods, not interesting things.\n- You depend on others to produce interesting goods for you, and you pay them money — basically to keep playing the game.\n- Becoming an adult, becoming a businessman, feels magical: how do you earn money? Somehow you just earn it.\n- Earning money doesn't feel like the value you generated — it feels like the result of a game you participated in.\n- To earn money you have to perform: make people believe you have value — as if you already have money — in order to earn money.\n- The other side of the same performance: people feel they have to spend money because they have it, so they give it to you.\n- You can end up with a product that has no use whatsoever — and the exchange still happens through the performance.\n- Unfinished: if this performance never happened…\n",
    "links": []
+  },
+  {
+   "id": "n-question-love-humanity-in-general",
+   "title": "love humanity in general",
+   "label": "love humanity in general",
+   "type": "question",
+   "category": "",
+   "kind": "",
+   "date": "",
+   "status": "todo",
+   "authors": "",
+   "year": "",
+   "venue": "",
+   "url": "",
+   "body": "# How can you love humanity in general, but not man in particular?\n\n## How this question is formed\n\n- Dostoyevsky: \"I love humanity, but I wonder at myself. The more I love humanity in general, the less I love man in particular.\"\n- r: human beings as a whole will always be an illusion，越是爱\"the prototype\"，就越是在一个美丽的泡泡里，具体的人就变得不堪入目。\n- n: The more I love humanity = I love living in this society/civilization = I am content, I am satisfied = I don't need anything, nothing is my \"missing piece\" = no particular man is special to me。\n\n## The compass\n\n```compass\naxes: not specific | specific | not all | all\nAgape | 0.80 | 0.80\ncynics / Pragmatists / Tinkerers | 0.80 | 0.20\n```\n\nThe other compass we made: [[n-question-what-is-normal]].\n",
+   "links": [
+    "n-question-what-is-normal"
+   ]
   },
   {
    "id": "n-question-rationality-in-games",
