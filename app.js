@@ -709,7 +709,7 @@ function compassHtml(code) {
   const { pts: seeds, axes } = parseCompass(code);
   return `<div class="compass" data-seeds="${esc(JSON.stringify(seeds))}" data-axes="${esc(JSON.stringify(axes))}">
 <div class="compass-chart" style="position:relative;max-width:560px;aspect-ratio:1;border:1px solid #111;margin:8px 0"></div>
-<div class="small">点一下空白处加个点；把鼠标放在点上，点 × 删掉。 <button class="compass-reset" style="border:none;background:none;padding:0;cursor:pointer;text-decoration:underline">[reset]</button></div>
+<div class="small">点一下空白处加个点；把鼠标放在点上，点 × 删掉。 <button class="compass-reset" style="border:none;background:none;padding:0;cursor:pointer;text-decoration:underline">[reset]</button> <button class="compass-copy" style="border:none;background:none;padding:0;cursor:pointer;text-decoration:underline">[复制链接]</button></div>
 </div>`;
 }
 
@@ -729,6 +729,36 @@ function initCompass(pageId) {
     if (!Array.isArray(saved.removed)) saved.removed = [];
     const store = () => { try { localStorage.setItem(key, JSON.stringify(saved)); } catch (e) {} };
     const points = () => seeds.filter((s) => !saved.removed.includes(s.label)).concat(saved.added);
+
+    // Share link: ?c=<base64url of {a: added, r: removed}> carries the whole
+    // chart state. Opening it replaces this browser's state with the link's,
+    // then the param is stripped so later edits stay local until next copy.
+    const encState = (s) => {
+      const bytes = new TextEncoder().encode(JSON.stringify({ a: s.added, r: s.removed }));
+      let bin = "";
+      bytes.forEach((b) => { bin += String.fromCharCode(b); });
+      return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+    };
+    const decState = (str) => {
+      const b64 = str.replace(/-/g, "+").replace(/_/g, "/");
+      const bin = atob(b64 + "=".repeat((4 - (b64.length % 4)) % 4));
+      const bytes = Uint8Array.from(bin, (ch) => ch.charCodeAt(0));
+      const o = JSON.parse(new TextDecoder().decode(bytes));
+      if (!o || !Array.isArray(o.a) || !Array.isArray(o.r)) return null;
+      return {
+        added: o.a.filter((q) => q && typeof q.label === "string" && isFinite(q.x) && isFinite(q.y))
+                  .map((q) => ({ label: q.label.slice(0, 40), x: Math.min(0.98, Math.max(0.02, q.x)), y: Math.min(0.98, Math.max(0.02, q.y)) })),
+        removed: o.r.filter((s) => typeof s === "string"),
+      };
+    };
+    try {
+      const c = new URLSearchParams(location.search).get("c");
+      if (c) {
+        const shared = decState(c);
+        if (shared) { saved = shared; store(); }
+        history.replaceState(null, "", location.pathname + location.hash);
+      }
+    } catch (e) {}
 
     const NS = "http://www.w3.org/2000/svg";
     const mk = (tag, attrs) => {
@@ -836,6 +866,20 @@ function initCompass(pageId) {
       saved = { added: [], removed: [] };
       store();
       render();
+    });
+
+    const copyBtn = el.querySelector(".compass-copy");
+    if (copyBtn) copyBtn.addEventListener("click", () => {
+      const url = location.origin + location.pathname + "?c=" + encState(saved) + location.hash;
+      const done = () => {
+        copyBtn.textContent = "[已复制]";
+        setTimeout(() => { copyBtn.textContent = "[复制链接]"; }, 1500);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done, () => window.prompt("复制这个链接", url));
+      } else {
+        window.prompt("复制这个链接", url);
+      }
     });
 
     render();
