@@ -28,6 +28,9 @@ function renderInlineCore(text) {
     }
     return `<span class="unresolved" title="page not found">${label}</span>`;
   });
+  h = h.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (m, alt, src) => {
+    return `<img src="${src}" alt="${alt}" style="max-width:100%;display:block;margin:8px 0">`;
+  });
   h = h.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, label, url) => {
     return `<a href="${esc(url)}">${label}</a>`;
   });
