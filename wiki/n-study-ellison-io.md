@@ -151,16 +151,14 @@ $(CS, \pi)$: no info $(0, 3)$, partial info $(\frac{4}{3}, \frac{8}{3})$, full i
 
 Step 1: let $g(s)$ be the PDF: $g(s) = \frac{\underline{s}}{s^2}$ on $[\underline{s}, \bar{s}]$, with an atom at $\underline{s}$.
 
-![Buyer valuation CDF G(s)](img/io-l2-cdf.svg)
+![Density g(s)](img/io-l2-density.svg =24%) ![Buyer valuation CDF G(s)](img/io-l2-cdf.svg =24%) ![Flat profit curve](img/io-l2-flat-profit.svg =24%) ![Surplus frontier](img/io-l2-frontier.svg =24%)
+
+Demand dropping this steeply after $\underline{s}$ is what makes the monopolist indifferent between charging $\underline{s}$ and any higher price in $[\underline{s}, \bar{s}]$.
 
 $$\forall p \in [\underline{s}, \bar{s}], \quad \text{demand} = 1 - G(p) = \frac{\underline{s}}{p}, \quad \text{so } \pi(p) = p \cdot \frac{\underline{s}}{p} = \underline{s}$$
 
 Profit is flat in $p$.
 
-![Flat profit curve](img/io-l2-flat-profit.svg)
-
 Step 2: no arbitrary $G \in G_{\underline{s}, \bar{s}}$ beats it — mean-preserving spread (CDF diagram; ticks $\bar{\pi}$ (= $\underline{s}$) and $\underline{s}_{max}$).
 
 Zero DWL frontier: the line from $(\pi = \mu, CS = 0)$ down to $(\mu - \underline{s}, \underline{s})$ — the buyer-optimal point.
-
-![Surplus frontier](img/io-l2-frontier.svg)

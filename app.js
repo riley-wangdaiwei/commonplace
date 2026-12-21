@@ -28,8 +28,11 @@ function renderInlineCore(text) {
     }
     return `<span class="unresolved" title="page not found">${label}</span>`;
   });
-  h = h.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (m, alt, src) => {
-    return `<img src="${src}" alt="${alt}" style="max-width:100%;display:block;margin:8px 0">`;
+  h = h.replace(/!\[([^\]]*)\]\(([^)\s]+)(?:\s*=(\d+(?:\.\d+)?%))?\)/g, (m, alt, src, w) => {
+    const style = w
+      ? `width:${w};display:inline-block;vertical-align:top;margin:4px 0`
+      : "max-width:100%;display:block;margin:8px 0";
+    return `<img src="${src}" alt="${alt}" style="${style}">`;
   });
   h = h.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, label, url) => {
     return `<a href="${esc(url)}">${label}</a>`;
