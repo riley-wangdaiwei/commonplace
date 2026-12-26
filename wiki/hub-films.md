@@ -164,3 +164,4 @@ category: film
 - [[n-film-the-count-of-monte-cristo]] — The Count of Monte Cristo (Kevin Reynolds)
 - [[n-film-l-a-confidential]] — L.A. Confidential (Curtis Hanson)
 - [[n-film-water-lilies]] — Water Lilies (Céline Sciamma)
+- [[n-film-an-elephant-sitting-still]] — 大象席地而坐 (Hu Bo)

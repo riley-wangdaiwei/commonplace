@@ -64,3 +64,4 @@ category: book
 - [[n-toread-the-picture-of-dorian-gray]] — The Picture of Dorian Gray (Oscar Wilde)
 - [[n-toread-waiting-for-god]] — Waiting for God (Simone Weil)
 - [[n-toread-critique-of-cynical-reason]] — Critique of Cynical Reason (Peter Sloterdijk)
+- [[n-book-orange-is-not-the-only-fruit]] — Orange Is Not the Only Fruit (Jeanette Winterson)
