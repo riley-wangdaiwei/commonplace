@@ -1,7 +1,7 @@
 {
  "meta": {
   "generator": "build.py",
-  "pages": 265
+  "pages": 264
  },
  "pages": [
   {
@@ -274,22 +274,6 @@
    "venue": "",
    "url": "",
    "body": "# Nicomachean Ethics\n\n- Author: Aristotle\n",
-   "links": []
-  },
-  {
-   "id": "n-book-orange-is-not-the-only-fruit",
-   "title": "Orange Is Not the Only Fruit",
-   "label": "",
-   "type": "book",
-   "category": "book",
-   "kind": "book",
-   "date": "2026-12-26",
-   "status": "done",
-   "authors": "Jeanette Winterson",
-   "year": "",
-   "venue": "",
-   "url": "",
-   "body": "# Orange Is Not the Only Fruit\n\n- Author: Jeanette Winterson\n",
    "links": []
   },
   {
