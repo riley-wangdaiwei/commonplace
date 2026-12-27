@@ -16,7 +16,7 @@ category: book
 - [[n-toread-jude-the-obscure]] — Jude the Obscure
 - [[n-toread-late-essays-coetzee]] — Late Essays (Coetzee)
 - [[n-toread-norton-anthology]] — Norton Anthology
-- [[n-toread-oranges-are-not-the-only-fruit]] — Oranges Are Not the Only Fruit
+- [[n-toread-oranges-are-not-the-only-fruit]] — Oranges Are Not the Only Fruit (Jeanette Winterson)
 - [[n-toread-the-art-of-voice-hoagland]] — The Art of Voice (Hoagland)
 - [[n-book-the-remains-of-the-day]] — The Remains of the Day (Kazuo Ishiguro)
 - [[n-toread-the-source-of-normativity-christine-kors]] — The source of normativity (Christine Korsgaard)
@@ -64,4 +64,3 @@ category: book
 - [[n-toread-the-picture-of-dorian-gray]] — The Picture of Dorian Gray (Oscar Wilde)
 - [[n-toread-waiting-for-god]] — Waiting for God (Simone Weil)
 - [[n-toread-critique-of-cynical-reason]] — Critique of Cynical Reason (Peter Sloterdijk)
-- [[n-book-orange-is-not-the-only-fruit]] — Orange Is Not the Only Fruit (Jeanette Winterson)
