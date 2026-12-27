@@ -22,6 +22,8 @@ label: ""
 - [Multiple Product Monopoly Pricing](#multiple-product-monopoly-pricing)
 - [Durable Goods Monopoly](#durable-goods-monopoly)
 - [Information Design](#information-design)
+- [History of IO](#history-of-io)
+- [Empirical IO](#empirical-io)
 
 Self-study notes. L01: Monopoly Pricing & Durable Goods, I — Glenn Ellison.
 
@@ -162,3 +164,24 @@ Profit is flat in $p$.
 Step 2: no arbitrary $G \in G_{\underline{s}, \bar{s}}$ beats it — mean-preserving spread (CDF diagram; ticks $\bar{\pi}$ (= $\underline{s}$) and $\underline{s}_{max}$).
 
 Zero DWL frontier: the line from $(\pi = \mu, CS = 0)$ down to $(\mu - \underline{s}, \underline{s})$ — the buyer-optimal point.
+
+## History of IO
+
+- Before 1960s: case studies
+- 60s ~ 70s: Structure-Conduct-Performance
+- 70s ~ 80s: The NEIO Revolution
+
+## Empirical IO
+
+Chevalier-Goolsbee as an example.
+
+- Motivations
+  - insights on theoretical model (durable goods model)
+  - Policy commenting (why are textbooks so expensive)
+- Good traits
+  - industry-specific & theoretical question of interest
+  - simplicity of business model
+  - $\Rightarrow$ easy data collection
+- Steps
+  - utility function + errors $\rightarrow$ derive demand curves
+  - estimate using data
